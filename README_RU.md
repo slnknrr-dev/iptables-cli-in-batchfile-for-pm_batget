@@ -11,6 +11,8 @@ iptables для Windows: таблица filter поверх Windows Firewall.
 | depends | [argp][] |
 | license | MIT |
 
+`iptables` показывает и меняет таблицу filter: цепочки INPUT, OUTPUT и FORWARD отображаются на правила Windows Firewall: `-L`, `-S`, `-A`, `-I`, `-D`, `-F`, `-P`, условия `-p`, `-s`, `-d`, `--dport`, `--sport`, `-i` и действия ACCEPT, DROP, REJECT.
+
 Пакет [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin) — Unix-подобного окружения для Windows на batch.
 
 ## Установка
@@ -21,7 +23,7 @@ batget install iptables
 
 ## Состояние
 
-Код переносится сюда из banix. Релиза пока нет.
+Работает. Код следует второму соглашению о вызове banix; вывод и коды выхода совпадают с первой версией. Каждая команда есть и одним файлом `.bat` в релизе.
 
 ## Лицензия
 
