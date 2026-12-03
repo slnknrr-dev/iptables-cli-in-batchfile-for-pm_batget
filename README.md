@@ -5,7 +5,7 @@ iptables for Windows: the filter table over Windows Firewall.
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.1.1 |
 | category | net |
 | bin | `iptables` |
 | depends | [argp][] |

@@ -5,7 +5,7 @@ iptables для Windows: таблица filter поверх Windows Firewall.
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.1.1 |
 | category | net |
 | bin | `iptables` |
 | depends | [argp][] |
